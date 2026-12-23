@@ -29,11 +29,12 @@ export const SITE_CONFIG: SiteConfig = {
 export const SITE_CONTENT: SiteContent = {
   hero: {
     name: "Ioty Randrianarivo",
-    specialty: "Web & Mobile Developer, Cybersecurity Enthusiast",
+    specialty:
+      "IT Enthusiast - Web & Mobile Developer, Cybersecurity, Data Analyst",
     summary:
       "Developer currently based in Antananarivo, Madagascar. \n" +
       "I specialize in web application development, whether front-end or back-end, although I can also handle mobile development, as well as database creation,management or application maintenance. \n" +
-      "I also have an interest in everything that is related to cybersecurity or related to Unix/Linux as well.",
+      "I also have an interest in everything that is related to cybersecurity, data analysis, or anything related to Unix/Linux as well.",
     email: "randrianarivoioty@gmail.com",
   },
   experience: [
@@ -95,8 +96,9 @@ export const SITE_CONTENT: SiteContent = {
       image: "/shopify-clon.png",
     },
     {
-      name: "ClonTagram",
-      summary: "A social network that replicates the features of Instagram",
+      name: "Beauty Saloon App",
+      summary:
+        "A web app that lets its users book appointments for a beauty saloon, as well as manage their appointments and services",
       linkPreview: "/",
       linkSource: "https://github.com/immois/astro-zen",
       image: "/clone-ig.png",
