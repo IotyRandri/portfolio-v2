@@ -79,12 +79,12 @@ export const SITE_CONTENT: SiteContent = {
   ],
   projects: [
     {
-      name: "SGI MADA App",
+      name: "Beauty Saloon App",
       summary:
-        "A web app that lets its administrators access the core features of its bank, from user management, dashboards, to loan management, and many much more.",
-      linkPreview: "/",
-      linkSource: "https://github.com/immois/astro-zen",
-      image: "/spotifu.png",
+        "A web app that lets its users book appointments for a beauty saloon, as well as manage their appointments and services",
+      linkPreview: "https://beauty-saloon-mean.vercel.app/",
+      linkSource: "https://gitlab.com/IotyRandri/m1p11mean-ioty-erico",
+      image: "/kalanoro-beauty-saloon-screenshot.png",
     },
     {
       name: "Migration API App",
@@ -96,12 +96,13 @@ export const SITE_CONTENT: SiteContent = {
       image: "/shopify-clon.png",
     },
     {
-      name: "Beauty Saloon App",
+      name: "SGI MADA App",
       summary:
-        "A web app that lets its users book appointments for a beauty saloon, as well as manage their appointments and services",
-      linkPreview: "https://beauty-saloon-mean.vercel.app/",
-      linkSource: "https://gitlab.com/IotyRandri/m1p11mean-ioty-erico",
-      image: "/kalanoro-beauty-saloon-screenshot.png",
+        "A web app that lets its administrators access the core features of its bank, from user management, dashboards, to loan management, and many much more.",
+      disabled: true,
+      linkPreview: "/",
+      linkSource: "/#",
+      image: "/spotifu.png",
     },
   ],
   about: {
