@@ -1,5 +1,7 @@
 # Ioty Randrianarivo — Personal Portfolio
 
+![Screenshot of the beauty salon booking app](./public/personal-portfolio-v2-screenshot.png)
+
 ## Building useful digital experiences, from idea to delivery.
 
 I’m **Ioty Randrianarivo**, a full-stack web developer based in Antananarivo, Madagascar. I build practical web applications across the stack—from clear, user-focused interfaces to the APIs and data systems behind them. My experience includes projects in banking, online coaching, and public health, working with teams from development through delivery.
