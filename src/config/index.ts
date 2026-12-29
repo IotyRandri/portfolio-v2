@@ -81,7 +81,7 @@ export const SITE_CONTENT: SiteContent = {
     {
       name: "Beauty Saloon App",
       summary:
-        "A web app that lets its users book appointments for a beauty saloon, as well as manage their appointments and services",
+        "A salon booking platform where clients can schedule and review appointments, while administrators manage bookings and salon services.",
       linkPreview: "https://beauty-saloon-mean.vercel.app/",
       linkSource: "https://gitlab.com/IotyRandri/m1p11mean-ioty-erico",
       image: "/kalanoro-beauty-saloon-screenshot.png",
