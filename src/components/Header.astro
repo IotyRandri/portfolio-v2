@@ -74,18 +74,21 @@ const { siteLogo, navLinks } = Astro.props;
   const observer = new IntersectionObserver(
     (entries) => {
       entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          navItems.forEach((item) => {
-            if (item.getAttribute("href") === `#${entry.target.id}`) {
-              item.classList.add("text-white", "md:after:opacity-100");
-            } else {
-              item.classList.remove("text-white", "md:after:opacity-100");
-            }
-          });
-        }
+        if (!entry.isIntersecting) return;
+
+        const activeItem = Array.from(navItems).find(
+          (item) => item.getAttribute("href") === `#${entry.target.id}`,
+        );
+        if (!activeItem) return;
+
+        navItems.forEach((item) => {
+          const isActive = item === activeItem;
+          item.classList.toggle("text-white", isActive);
+          item.classList.toggle("md:after:opacity-100", isActive);
+        });
       });
     },
-    { threshold: 0.5 },
+    { threshold: 0 },
   );
 
   document.querySelectorAll("section").forEach((section) => {
