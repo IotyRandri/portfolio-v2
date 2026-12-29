@@ -1,35 +1,61 @@
-# AstroZen - Personal Portfolio Website
+# Ioty Randrianarivo — Personal Portfolio
 
-AstroZen is a minimalist, accessible and responsive portfolio template for your personal portfolio website. It is built with Astro and TailwindCSS.
+## Building useful digital experiences, from idea to delivery.
 
-![zen-og](https://github.com/user-attachments/assets/7a72aaae-6652-4cd0-becc-8e6a3c224993)
+I’m **Ioty Randrianarivo**, a full-stack web developer based in Antananarivo, Madagascar. I build practical web applications across the stack—from clear, user-focused interfaces to the APIs and data systems behind them. My experience includes projects in banking, online coaching, and public health, working with teams from development through delivery.
 
-> [!NOTE]
-> The information contained in this template, including names, images, and content, is entirely fictitious and is intended solely to give the design a realistic appearance. Any coincidence with real-life people, events, or situations is purely coincidental. It is recommended that you replace this information with your own information.
+I’m open to international opportunities, whether remote, on-site, or hybrid. Explore my experience and selected projects, or [get in touch](mailto:randrianarivoioty@gmail.com) to discuss working together.
 
-## 🔥 Features
+## Portfolio
 
-- [x] Minimalist design. clean and simple
-- [x] Mobile-first responsive layout
-- [x] SEO-friendly and accessible
-- [x] Easy to customize with a single configuration file
+- **Professional experience:** Contributions to full-stack applications for banking, online coaching, and public-health teams.
+- **Selected work:** An appointment-booking experience for a beauty saloon, a medical-supplies tracking application, and a banking platform. Some work is confidential, so source code and live previews are not publicly available.
+- **Areas of interest:** Web and mobile development, cybersecurity, data analysis, and Unix/Linux.
+- **Connect:** Contact me by email, find me on social platforms, or download my CV from the portfolio.
 
-## ✅ Lighthouse Score
+## Lighthouse Score
 
 ![performance](https://github.com/user-attachments/assets/4f95e2ca-03f9-4996-9e34-dcd179194c58)
 
-## 🚀 Getting Started
+## Built with
 
-Clone this repository to your local machine using Git.
+- [Astro](https://astro.build/) for the site and reusable components
+- [TypeScript](https://www.typescriptlang.org/) for typed portfolio content
+- [Tailwind CSS](https://tailwindcss.com/) for responsive styling
+- [pnpm](https://pnpm.io/) for package management
 
-```scheme
-git clone https://github.com/immois/astro-zen.git
-cd astro-zen
+## Run locally
+
+You’ll need [Node.js](https://nodejs.org/) **22.12.0 or newer** and pnpm.
+
+```sh
+git clone https://github.com/IotyRandri/portfolio-v2.git
+cd portfolio-v2
+pnpm install
+pnpm dev
 ```
 
-| Command        | Action                                       |
-| :------------- | :------------------------------------------- |
-| `pnpm install` | Installs dependencies                        |
-| `pnpm dev`     | Starts local dev server at `localhost:4321`  |
-| `pnpm build`   | Build your production site to `./dist/`      |
-| `pnpm preview` | Preview your build locally, before deploying |
+Astro starts the development server at `http://localhost:4321`.
+
+| Command | Description |
+| --- | --- |
+| `pnpm dev` | Start the local development server |
+| `pnpm build` | Type-check and build the production site into `dist/` |
+| `pnpm preview` | Preview the production build locally |
+
+## Customize
+
+Most portfolio text, work history, project details, and profile links are maintained in [`src/config/index.ts`](src/config/index.ts). Update the images and downloadable CV in `public/` to use your own assets.
+
+The page is composed from Astro components in `src/components/`, with its shared layout in `src/layouts/` and global styles in `src/styles/`.
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/ioty-randrianarivo-181b17275)
+- [GitHub](https://github.com/IotyRandri)
+- [GitLab](https://gitlab.com/IotyRandri/)
+- [Email](mailto:randrianarivoioty@gmail.com)
+
+## Credits
+
+This portfolio is based on the [AstroZen](https://github.com/immois/astro-zen) starter. Original design and development credit belongs to [Moisés Machuca](https://github.com/immois); this repository has been adapted with my own portfolio content and project details.
