@@ -12,6 +12,7 @@ export interface SiteContent {
   hero: HeroProps;
   experience: ExperienceProps[];
   projects: ProjectProps[];
+  techStack: TechStackCategory[];
   about: AboutProps;
 }
 
@@ -37,6 +38,11 @@ export interface ProjectProps {
   linkPreview?: string;
   linkSource?: string;
   disabled?: boolean;
+}
+
+export interface TechStackCategory {
+  name: string;
+  technologies: string[];
 }
 
 export interface AboutProps {

@@ -1,0 +1,97 @@
+---
+import Section from "./Section.astro";
+
+interface Props {
+  categories: {
+    name: string;
+    technologies: string[];
+  }[];
+}
+
+const { categories } = Astro.props;
+---
+
+<Section text="Tech Stack" href="tech-stack">
+  <p class="mb-14 text-base text-neutral md:text-lg">
+    From intuitive interfaces to dependable APIs and databases, these are the
+    technologies I use to turn ideas into useful web experiences.
+  </p>
+
+  <ul class="sr-only">
+    {
+      categories.map(({ name, technologies }) => (
+        <li>
+          {name}: {technologies.join(", ")}
+        </li>
+      ))
+    }
+  </ul>
+
+  <div class="tech-marquee overflow-hidden" aria-hidden="true">
+    <div class="tech-marquee__track flex w-max">
+      {
+        [0, 1].map(() => (
+          <div class="mr-8 flex shrink-0 items-center gap-4">
+            {categories.map(({ name, technologies }) => (
+              <section class="flex shrink-0 items-center gap-3 rounded-xl border border-neutral/30 bg-[#1c232d]/85 px-5 py-4">
+                <h3 class="font-serif text-2xl font-medium whitespace-nowrap text-primary">
+                  {name}
+                </h3>
+                <ul class="flex gap-2.5">
+                  {technologies.map((technology) => (
+                    <li class="rounded-full border border-neutral/30 px-4 py-2 text-base whitespace-nowrap text-neutral">
+                      {technology}
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            ))}
+          </div>
+        ))
+      }
+    </div>
+  </div>
+
+  <div class="tech-marquee__static hidden gap-3">
+    {
+      categories.map(({ name, technologies }) => (
+        <section class="flex flex-wrap items-center gap-x-5 gap-y-3 rounded-xl border border-neutral/30 bg-[#1c232d]/85 p-5">
+          <h3 class="font-serif text-2xl font-medium text-primary">{name}</h3>
+          <ul class="flex flex-wrap gap-2.5">
+            {technologies.map((technology) => (
+              <li class="rounded-full border border-neutral/30 px-4 py-2 text-base text-neutral">
+                {technology}
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))
+    }
+  </div>
+</Section>
+
+<style>
+  @keyframes tech-marquee {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+
+  .tech-marquee__track {
+    animation: tech-marquee 30s linear infinite;
+  }
+
+  .tech-marquee:hover .tech-marquee__track {
+    animation-play-state: paused;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .tech-marquee {
+      display: none;
+    }
+
+    .tech-marquee__static {
+      display: grid;
+    }
+  }
+</style>

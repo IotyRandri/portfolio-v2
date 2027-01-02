@@ -11,6 +11,7 @@ export const SITE_CONFIG: SiteConfig = {
   navLinks: [
     { text: "Experience", href: "#experience" },
     { text: "Projects", href: "#projects" },
+    { text: "Tech Stack", href: "#tech-stack" },
     { text: "About", href: "#about" },
   ],
   socialLinks: [
@@ -103,6 +104,20 @@ export const SITE_CONTENT: SiteContent = {
       linkPreview: "/",
       linkSource: "/#",
       image: "/spotifu.png",
+    },
+  ],
+  techStack: [
+    {
+      name: "Frontend",
+      technologies: ["React.js", "Next.js"],
+    },
+    {
+      name: "Backend",
+      technologies: ["Node.js", "Express", "PHP", "Spring Boot"],
+    },
+    {
+      name: "Databases & ORM",
+      technologies: ["PostgreSQL", "MySQL", "Prisma"],
     },
   ],
   about: {
