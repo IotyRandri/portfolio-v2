@@ -103,7 +103,7 @@ export const SITE_CONTENT: SiteContent = {
       disabled: true,
       linkPreview: "/",
       linkSource: "/#",
-      image: "/spotifu.png",
+      image: "/SGI-MADA-App-screenshot.png",
     },
   ],
   techStack: [
