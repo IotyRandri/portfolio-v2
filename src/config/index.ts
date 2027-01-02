@@ -125,6 +125,10 @@ export const SITE_CONTENT: SiteContent = {
         "Spring Data JPA",
       ],
     },
+    {
+      name: "Project Management & Version Control",
+      technologies: ["Git", "GitHub", "GitLab", "Jira"],
+    },
   ],
   about: {
     description: `
