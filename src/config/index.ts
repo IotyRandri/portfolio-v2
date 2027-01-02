@@ -109,15 +109,21 @@ export const SITE_CONTENT: SiteContent = {
   techStack: [
     {
       name: "Frontend",
-      technologies: ["React.js", "Next.js"],
+      technologies: ["Angular", "React.js", "Next.js"],
     },
     {
       name: "Backend",
-      technologies: ["Node.js", "Express", "PHP", "Spring Boot"],
+      technologies: ["Python", "Node.js", "Express", "PHP", "Spring Boot"],
     },
     {
       name: "Databases & ORM",
-      technologies: ["PostgreSQL", "MySQL", "Prisma"],
+      technologies: [
+        "PostgreSQL",
+        "MongoDB",
+        "MySQL",
+        "Prisma",
+        "Spring Data JPA",
+      ],
     },
   ],
   about: {
